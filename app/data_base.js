@@ -338,7 +338,7 @@ export const books = [
         year: "2006",
         img: "./img/livros/exatas/fisica_seed_pr.png",
         subSection: "fisica",
-        description: "A Física é uma C"iência que tem como objeto de estudo o Universo, sua evolução, suas transformações e as interações que nele se apresentam. Por alguma razão, os fenômenos da natureza obedecem a equações matemáticas"
+        description: "A Física é uma Ciência que tem como objeto de estudo o Universo, sua evolução, suas transformações e as interações que nele se apresentam. Por alguma razão, os fenômenos da natureza obedecem a equações matemáticas"
     }
 
 ]
