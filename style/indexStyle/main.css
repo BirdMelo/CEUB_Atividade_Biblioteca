@@ -1,0 +1,80 @@
+main {
+    margin-left: 250px;
+}
+.subSection {
+    position: relative;
+    padding: 20px 70px;
+}
+.book_list {
+    display: flex;
+    gap: 16px;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+    padding: 6px;
+
+}
+.book_item {
+    flex: 0 0 200px;
+    width: 400px;
+    padding: 8px;
+    background-color: var(--bg_containers_main);
+    border: solid 2px var(--bg_containers_highlight);
+    box-shadow: 0px 0px 6px var(--light_color);
+}
+.book_item img {
+    border-radius: 4px;
+}
+.book_item a {
+    display: block;
+    align-self: center;
+    background-color: var(--bg_containers_highlight);
+    padding: 4px 16px;
+    font-size: 0.7rem;
+    margin: 16px 0;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--bg_containers_main);
+}
+.book_item a:hover {
+    outline: 2px solid var(--text_color);
+    color: var(--text_color);
+    background-color: var(--bg_containers_main);
+}
+.book_item .title {
+    color: var(--text_color);
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+.book_item .author {
+    color: var(--text_color);
+    margin-bottom: 0;
+    font-size: 0.6rem;
+    margin-top: auto;
+}
+
+.scroll-prev-btn, .scroll-next-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 4px;
+}
+.scroll-prev-btn:hover, .scroll-next-btn:hover {
+    background-color: var(--bg_containers_main);
+}
+.scroll-prev-btn {
+    left: 30px;
+}
+
+.scroll-next-btn {
+    right: 30px;
+}

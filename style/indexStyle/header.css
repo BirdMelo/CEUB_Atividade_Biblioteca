@@ -1,0 +1,5 @@
+header {
+    background-color: var(--bg_containers_highlight);
+    padding: 8px 16px;
+    margin-bottom: 24px;
+}

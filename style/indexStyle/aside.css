@@ -1,0 +1,31 @@
+aside {
+    position: fixed;
+    width: 236px;
+}
+aside h2 {
+    font-size: 1.4rem;
+    text-align: center;
+}
+aside ul {
+    padding: 0;
+}
+aside ul li {
+    list-style: none;
+    width: 100%;
+    padding: 4px;
+    display: flex;
+    justify-content: center;
+}
+aside ul li a {
+    display: block;
+    text-decoration: none;
+    color: var(--text_color);
+    background-color: var(--bg_interactiveElements);
+    border: var(--text_color) solid 1px;
+    width: 100%;
+    padding: 8px;
+    text-align: center;
+}
+aside ul li a:hover {
+    background-color: var(--bg_interactiveElements_hover);
+}

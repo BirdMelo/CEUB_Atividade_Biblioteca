@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./img/logos/logo_short.svg">
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="./style/root.css">
+    <script 
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+        crossorigin="anonymous" defer
+    ></script>
+    <script src="./app/script.js" defer type="module"></script>
+</head>
+<body>
+    <header>
+        <img src="./img/logos/logo_long.svg" alt="logo">
+    </header>
+    <aside>
+        <h2>Sessões de Livros</h2>
+        <ul>
+            <li><a href="#infantil_section">Infantil</a></li>
+            <li><a href="#didatico_section">Didático</a></li>
+            <li><a href="#cursos_section">Cursos</a></li>
+            <li><a href="#exatas_section">Ciências Exatas</a></li>
+        </ul>
+    </aside>
+    <main>
+        <section id="infantil_section">
+            <h3>Infantil</h3>
+            <div class="subSection">
+                <h4>Recentes</h4>
+                <ul class="book_list" data-subsection="recentes"></ul>
+                <button class="scroll-prev-btn">&#10094;</button>
+                <button class="scroll-next-btn">&#10095;</button>
+            </div>
+            <div class="subSection">
+                <h4>Alfabetização</h4>
+                <ul class="book_list" data-subsection="alfabetizacao"></ul>
+                <button class="scroll-prev-btn">&#10094;</button>
+                <button class="scroll-next-btn">&#10095;</button>
+            </div>
+            
+        </section>
+        <section id="didatico_section">
+            <h3>Didático</h3>
+            <div class="subSection">
+                <h4>Fundamental</h4>
+                <ul class="book_list" data-subsection="fundamental"></ul>
+                <button class="scroll-prev-btn">&#10094;</button>
+                <button class="scroll-next-btn">&#10095;</button>
+            </div>
+            <div class="subSection">
+                <h4>Ensino Médio</h4>
+                <ul class="book_list" data-subsection="ensino_medio"></ul>
+                <button class="scroll-prev-btn">&#10094;</button>
+                <button class="scroll-next-btn">&#10095;</button>
+            </div>
+        </section>
+        <section id="cursos_section">
+            <h3>Cursos</h3>
+            <div class="subSection">
+                <ul class="book_list" data-subsection="cursos"></ul>
+                <button class="scroll-prev-btn">&#10094;</button>
+                <button class="scroll-next-btn">&#10095;</button>
+            </div>
+        </section>
+        <section id="exatas_section">
+            <h3>Livros das Ciências Exatas</h3>
+            <div class="subSection">
+                <h4>Matemática</h4>
+                <ul class="book_list" data-subsection="matematica"></ul>
+                <button class="scroll-prev-btn">&#10094;</button>
+                <button class="scroll-next-btn">&#10095;</button>
+            </div>
+            <div class="subSection">
+                <h4>Fisica</h4>
+                <ul class="book_list" data-subsection="fisica"></ul>
+                <button class="scroll-prev-btn">&#10094;</button>
+                <button class="scroll-next-btn">&#10095;</button>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div>
+            <p>Atividade criada para desenvolver habilidade de HTML/CSS/JS</p>
+            <p>João Pedro de Melo Naves RA:222509476</p>
+        </div>
+        <img
+            src="https://yt3.googleusercontent.com/ytc/AIdro_mLbLmjn88yy-qVIFbwh7mQod0FMXNYErg91BHL6saiABM=s900-c-k-c0x00ffffff-no-rj" 
+            alt="CEUB Icon"
+            style="width: 50px; border-radius: 16px;"
+        >
+    </footer>
+</body>
+</html>
